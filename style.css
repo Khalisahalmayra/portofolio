@@ -1,0 +1,787 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: auto;
+    background-color: rgb(0, 0, 32);
+    overflow: auto;
+}
+
+/*costum scroll bar*/
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: white;
+}
+::-webkit-scrollbar-thumb{
+    background: yellow;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: yellow;
+}
+
+/*navbar costume*/
+
+nav{
+    width: 100%;
+    height: 10vh;
+    position: sticky;
+}
+.nav-container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo{
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.logo span{
+    color: yellow;
+    text-shadow: 0 0 10px yellow;
+}
+.hamburg,
+.cancel{
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: white;
+    display: none;
+    font-size: clamp(2.5rem, 0.5rem + 5vw, 3rem);
+}
+.nav-container .links{
+    display: flex;
+}
+.nav-container .links a{
+    font-size: 1.2rem;
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: 550;
+    transition: 0.3s linear;
+}
+.nav-container .links a:hover{
+    color: yellow;
+    border-bottom: 2px solid yellow;
+}
+.dropdown{
+    z-index: 100;
+    position: absolute;
+    top: 0;
+    transform: translateY(-500px);
+    width: 100%;
+    height: auto;
+    backdrop-filter: blur(4px)brightness(40%);
+    box-shadow: 0 0 20px black;
+    transition: 0.2s linear;
+}
+.dropdown .links a{
+display: flex;
+color: white;
+text-decoration: none;
+padding: 15px 0;
+justify-content: center;
+align-items: center;
+transition: 0.2s linear;
+}
+.dropdown .links a:hover{
+    background-color: yellow;
+}
+section{
+    width: 100%;
+    height: 90vh;
+}
+.main-container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.main-container .content{
+    color: white;
+    width: 40%;
+    min-height: 100px;
+}
+.content h1{
+    font-size: clamp(1rem, 1rem + 5vw, 1.8rem);
+}
+.content h1 span{
+    font-weight: 700;
+    text-shadow: 0 0 10px yellow;
+    color: yellow;
+}
+.content .typewriter{
+    font-size: clamp(1rem, 1rem + 5vw, 2.5rem);
+    font-weight: 700;
+}
+.content .typewriter span{
+    color: yellow;
+    text-shadow: 0 0 10px yellow;
+}
+.content p{
+    font-size: clamp(0.4rem, 0.2rem + 9vw, 1rem);
+    margin: 10px 0;
+}
+
+.social-links{
+    margin-left: -300px;
+}
+.social-links i{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: transparent;
+    border: 0.2rem solid yellow;
+    border-radius: 50%;
+    color: yellow;
+    margin: 0 15px;
+    font-size: 1.5rem;
+    transition: 0.2s linear;
+}
+.social-links i:hover{
+    scale: 1.3;
+    fill: drop-shadow(0 0 10px yellow);
+    color: black;
+    background-color: yellow;
+}
+
+.main-container .Image{
+    width: 500px;
+    height: 80vh;
+    border-radius: 100%;
+    overflow: hidden;
+    box-shadow: 0 0 50px yellow;
+}
+.main-container .Image img{
+    width: 100%;
+}
+.main-container .Image:hover{
+    animation: animate 1.5s ease-in-out infinite;
+}
+@keyframes animate {
+    0%{
+        scale: 1;
+    }
+    5000%{
+        scale: 1.05;
+    }
+    100%{
+        scale: 1;
+    }   
+}
+
+    /* home Section */
+
+.about {
+    padding: 50px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.about-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.about-header p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-left img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.about-right {
+    max-width: 600px;
+    text-align: left;
+}
+
+.about-right h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.about-right p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-right .button {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.about-right .button:hover {
+    background: #2980b9;
+}
+
+@media (max-width:884px) {
+    nav .logo{
+        position: absolute;
+        top: 16px;
+        left: 15px;
+        font-size: 1.5rem;
+    }
+    .main-container{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .nav-container .links{
+        display: none;
+    }
+    .hamburg,
+    .cancel{
+        display: block;
+    }
+    .main-container .content{
+        width: 80%;
+    }  
+    .social-links i{
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    .main-container .Image{
+        width: 50%;
+        height: 60%;
+    }
+}
+@media (max-width:440px) {
+    .main-container .Image{
+        width: 70%;
+        height: 60%;
+    }
+    .main-container .content{
+        width: 80%;
+    }
+    .main-container .button{
+        margin-top: 15px;
+    }
+}
+
+/*about me*/
+
+.about {
+    background-color: rgb(0, 0, 32);
+    margin-top: 150px;
+    padding: 50px 20px; 
+    color: #ffffff; 
+    font-family: 'Arial', sans-serif; 
+}
+.about span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: yellow; /* Warna sesuai dengan contoh */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about span::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: yellow;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+.about-header h1 {
+    text-align: center; 
+    font-size: 36px; 
+    margin-bottom: 30px; 
+    color: #ffcc00; 
+}
+
+.about-content {
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+}
+
+.about-left {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+}
+
+.about-left img {
+    margin-top: 50px;
+    margin-right: 100px;
+    width: 500px;
+}
+
+.about-right {
+    flex: 1; 
+    text-align: left; 
+    line-height: 1.6; 
+}
+
+.about-right h2 {
+    font-size: 28px; 
+    margin-bottom: 20px; 
+    color: #ffcc00; 
+}
+
+.about-right p {
+    font-size: 16px; 
+    color: white;
+    margin-bottom: 15px; 
+}
+
+.btn {
+    display: flex; /* Aktifkan Flexbox */
+    justify-content: center; /* Pusatkan tombol secara horizontal */
+    align-items: center; /* Pusatkan secara vertikal */
+    gap: 20px; /* Berikan jarak antar tombol */
+    margin-top: 20px; /* Beri margin atas agar tidak terlalu rapat */
+}
+
+.btn button {
+    width: auto; /* Sesuaikan lebar tombol dengan konten */
+    padding: 10px 20px; /* Berikan ruang dalam tombol */
+    background-color: yellow;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: yellow;
+    border: 2px solid yellow;
+    box-shadow: 0 0 10px 2px yellow;
+}
+
+
+/*skill*/
+ 
+.skill {
+    margin-top: 150px;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.skill .title span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: yellow;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.skill .skill-details .text .topic {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.skill .skill-details .text p {
+    font-size: 1rem;
+    margin-top: 10px;
+    color: white;
+}
+
+/* Container Flexbox untuk elemen skill */
+.boxes {
+    display: flex; /* Flexbox aktif */
+    flex-wrap: wrap; /* Baris baru untuk elemen jika layar kecil */
+    justify-content: center; /* Posisi tengah horizontal */
+    gap: 20px; /* Jarak antar elemen */
+    margin-top: 30px;
+}
+
+/* Individual Box */
+.box {
+    background-color: yellow;
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.box .topic {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+}
+
+/* Hover efek */
+.box:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: yellow;
+    border: 2px solid yellow;
+    box-shadow: 0 0 10px 2px yellow;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .skill-title{
+       margin-bottom: 1000px;
+    }
+    .boxes {
+        flex-direction: column; /* Ubah ke vertikal di layar kecil */
+        gap: 15px;
+    }
+
+    .box {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* my project */
+section#Project {
+    margin-top: 150px;
+    padding: 50px 20px;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: yellow; /* Warna sesuai dengan contoh */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.title span::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: yellow;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Project Container */
+.project-item {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+    justify-content: flex-end; /* Menata item ke kanan */
+}
+
+/* Gambar Project */
+.project-item img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Konten Project */
+.project-content {
+    flex: 1;
+    max-width: 60%; /* Batas lebar konten teks */
+}
+
+/* Judul dan Deskripsi */
+.project-content .judul {
+    font-size: 1.5em;
+    font-weight: bold;
+    color:yellow;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    font-size: 0.9em;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Tombol */
+.project-content .button-container a {
+    text-decoration: none;
+    color: #fff;
+    background-color: yellow;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.project-content .button-container a:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: yellow;
+    border: 2px solid yellow;
+    box-shadow: 0 0 10px 2px yellow;
+}
+
+.project-content .button-container a span {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .project-item {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center; /* Rata tengah di mobile */
+    }
+
+    .project-item img {
+        width: 100%;
+        max-width: 400px; /* Membatasi lebar gambar */
+    }
+
+    .project-content {
+        text-align: center;
+        max-width: 100%; /* Memastikan konten teks lebar penuh */
+    }
+}
+
+/*contact me*/
+
+.contact {
+    margin-top: 900px;
+    padding: 50px 20px;
+}
+
+.contact span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: yellow; /* Warna sesuai dengan contoh */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contact span::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: yellow;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Text Heading */
+.contact .text {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact .text .topic {
+    font-size: 2em;
+    font-weight: bold;
+    color: yellow;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contact .text p {
+    font-size: 1.2em;
+    color: white;
+}
+
+/* Contact Form Container */
+.contact-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+/* Form Labels */
+.contact-form label {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    color: #333;
+    box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: yellow;
+    outline: none;
+}
+
+/* Textarea Specific */
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Submit Button */
+.contact-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: yellow;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: scale(1.1);
+    background-color: transparent;
+    color: yellow;
+    border: 2px solid yellow;
+    box-shadow: 0 0 10px 2px yellow;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 1.1em;
+    }
+
+    .contact-btn {
+        font-size: 1.1em;
+    }
+}
+
+/* Footer Section */
+footer {
+    margin-top: 300px;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 1em;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Footer Text */
+footer .text {
+    font-size: 1em;
+}
+
+/* Link Styling */
+footer .text a {
+    color: #ffbb00; /* Warna oranye untuk link */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer .text a:hover {
+    color: #ffaa00; /* Warna oranye terang ketika hover */
+    text-decoration: underline;
+}
+
+/* Copyright Text */
+footer .text span {
+    display: inline-block;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.social-footer i{
+    margin-top: 300px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: transparent;
+    border: 0.2rem solid yellow;
+    border-radius: 50%;
+    color: yellow;
+    margin: 0 15px;
+    font-size: 1.5rem;
+    transition: 0.2s linear;
+}
+.social-footer i:hover{
+    scale: 1.3;
+    fill: drop-shadow(0 0 10px yellow);
+    color: black;
+    background-color: yellow;
+}
+
